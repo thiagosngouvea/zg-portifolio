@@ -202,7 +202,7 @@ export function PortfolioClient() {
           }
         });
       },
-      { threshold: 0.08 }
+      { threshold: 0.01, rootMargin: "0px 0px -10px 0px" }
     );
 
     els.forEach((el) => obs.observe(el));

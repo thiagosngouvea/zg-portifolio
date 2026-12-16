@@ -53,15 +53,15 @@ export function ContactSection({ data, lang, t, onCopy }: ContactSectionProps) {
   const lines =
     lang === "en"
       ? [
-          `Hi Zózimo! I saw your portfolio and would like to talk about: ${scopeLabel}.`,
-          nameVal.trim() ? `Name / Company: ${nameVal.trim()}` : "",
-          notesVal.trim() ? `Details: ${notesVal.trim()}` : "",
-        ].filter(Boolean)
+        `Hi Zózimo! I saw your portfolio and would like to talk about: ${scopeLabel}.`,
+        nameVal.trim() ? `Name / Company: ${nameVal.trim()}` : "",
+        notesVal.trim() ? `Details: ${notesVal.trim()}` : "",
+      ].filter(Boolean)
       : [
-          `Olá Zózimo! Vi seu portfólio e gostaria de conversar sobre: ${scopeLabel}.`,
-          nameVal.trim() ? `Nome / Empresa: ${nameVal.trim()}` : "",
-          notesVal.trim() ? `Detalhes: ${notesVal.trim()}` : "",
-        ].filter(Boolean);
+        `Olá Zózimo! Vi seu portfólio e gostaria de conversar sobre: ${scopeLabel}.`,
+        nameVal.trim() ? `Nome / Empresa: ${nameVal.trim()}` : "",
+        notesVal.trim() ? `Detalhes: ${notesVal.trim()}` : "",
+      ].filter(Boolean);
 
   const message = lines.join("\n");
   const waHref = `${data.profile.whatsappUrl}?text=${encodeURIComponent(message)}`;
